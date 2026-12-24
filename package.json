@@ -1,0 +1,10 @@
+{
+  "name": "calculadora-vps-n8n",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculadora de vCPU, RAM, NVMe y tráfico para un VPS con n8n, Coolify, Docker o MetaTrader",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
